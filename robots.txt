@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://get-clubhouse-fire-formula-review.vercel.app/sitemap.xml
